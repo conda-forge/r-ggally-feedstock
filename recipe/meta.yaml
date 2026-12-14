@@ -3,7 +3,7 @@
 
 package:
   name: r-ggally
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: e84a4ee527dbd6d7a74cb90030d0c3ffadd0b93c239e3a89c1ecdf8f412a58ec
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
